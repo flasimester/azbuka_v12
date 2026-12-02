@@ -48,7 +48,3 @@ Word and sentence lists live in `index.html` as `W` (words) and `SEN` (sentences
 The word list was built from the Russian entries of the English Wiktionary, via the [Wiktionary-Dictionaries](https://github.com/Vuizur/Wiktionary-Dictionaries) project (extracted with [kaikki.org](https://kaikki.org) / Wiktextract), and ranked with [wordfreq](https://github.com/rspeer/wordfreq). Wiktionary content is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and the GFDL, so if you reuse or redistribute the word data, keep this attribution and share it under the same terms.
 
 Most of the sentences were written for this project. Stress marks and translations may contain mistakes, so please open an issue or pull request if you spot one.
-
-## License
-
-Add a `LICENSE` file for the code that suits you (for example MIT). The word data keeps the Wiktionary licence described above.
